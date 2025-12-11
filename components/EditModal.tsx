@@ -156,10 +156,10 @@ export const EditModal: React.FC<EditModalProps> = ({ component, isOpen, onClose
                                                 placeholder="Subsection Title" 
                                                 value={section.title} 
                                                 onChange={(e) => updateSection(idx, 'title', e.target.value)} 
-                                                className="mb-2 h-8 text-sm font-semibold pr-8"
+                                                className="mb-2 h-8 text-sm font-normal pr-8"
                                             />
                                             <textarea 
-                                                className="flex w-full rounded-md border border-input bg-background px-3 py-2 text-xs ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                                                className="flex min-h-[100px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
                                                 value={section.content}
                                                 onChange={(e) => updateSection(idx, 'content', e.target.value)}
                                                 placeholder="Subsection content..."

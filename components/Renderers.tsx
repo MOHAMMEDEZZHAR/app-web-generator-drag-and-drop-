@@ -57,7 +57,7 @@ const ComponentWrapper: React.FC<RendererProps & { children: React.ReactNode }> 
       ) : (
         <div className="p-6 flex-grow flex flex-col">
           {component.data.title && component.type !== ComponentType.DIVIDER && <h3 className="text-lg font-semibold mb-1">{component.data.title}</h3>}
-          {component.data.subtitle && component.type !== ComponentType.DIVIDER && <p className="text-sm text-muted-foreground mb-4">{component.data.subtitle}</p>}
+          {component.data.subtitle && component.type !== ComponentType.DIVIDER && <h4 className="text-md font-semibold mb-4 text-foreground/80">{component.data.subtitle}</h4>}
           <div className="flex-grow w-full">
               {children}
           </div>
